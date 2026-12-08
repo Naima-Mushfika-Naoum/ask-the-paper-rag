@@ -1,0 +1,5 @@
+Retriever,Hit@4 (all 24),MRR@10 (all 24),Hit@4 paper wording,Hit@4 paraphrased,MRR@10 paraphrased
+Hybrid + rerank,0.75,0.672,0.75,0.75,0.622
+Hybrid (RRF),0.667,0.539,0.688,0.625,0.484
+Dense,0.583,0.473,0.562,0.625,0.481
+BM25,0.75,0.611,0.75,0.75,0.604

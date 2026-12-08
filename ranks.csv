@@ -1,0 +1,25 @@
+,set,Hybrid + rerank,Hybrid (RRF),Dense,BM25
+How many images were curated?,paper wording,3,3.0,7.0,1.0
+What was the severity prediction accuracy?,paper wording,1,1.0,1.0,2.0
+Which public dataset were the images taken from?,paper wording,1,1.0,7.0,2.0
+How many images did the original dataset have before filtering?,paper wording,6,6.0,8.0,8.0
+Which pretrained CNN was used as the backbone for disease detection?,paper wording,8,9.0,,1.0
+What was the mean cross-validation accuracy of the detection model?,paper wording,1,1.0,1.0,1.0
+How many images were in the held-out test set?,paper wording,1,1.0,1.0,2.0
+What size were the images resized to?,paper wording,1,5.0,,1.0
+Which classifier was used for leaf texture?,paper wording,10,,,
+Which texture features were extracted from the leaf images?,paper wording,1,1.0,1.0,1.0
+What weight did the spot distribution model get in the voting?,paper wording,1,4.0,10.0,2.0
+What spot density value counts as high?,paper wording,10,,4.0,
+How many diseased images were manually annotated?,paper wording,1,2.0,1.0,5.0
+What validation accuracy did the spot distribution model reach?,paper wording,1,1.0,2.0,2.0
+Who verified the annotation labels?,paper wording,1,1.0,1.0,1.0
+Which fungus causes strawberry leaf scorch?,paper wording,3,2.0,4.0,1.0
+How large was the cleaned photo collection after filtering?,paraphrased,8,8.0,3.0,
+What score did the final staging step achieve against the rubric?,paraphrased,1,1.0,1.0,2.0
+Where did the leaf photos originally come from?,paraphrased,1,6.0,,1.0
+Which network reused frozen ImageNet weights to spot sick leaves?,paraphrased,4,4.0,8.0,1.0
+"What model sorted leaves into smooth, crinkled or rough?",paraphrased,2,3.0,4.0,1.0
+How were the five symptom models combined into one decision?,paraphrased,1,1.0,1.0,1.0
+What organism is responsible for the disease studied?,paraphrased,10,,7.0,
+How many photos were kept aside for the final unseen evaluation?,paraphrased,1,1.0,1.0,3.0
