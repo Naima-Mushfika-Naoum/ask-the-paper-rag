@@ -1,0 +1,10 @@
+pypdf
+sentence-transformers
+chromadb
+rank_bm25
+transformers
+accelerate
+torch
+gradio
+pandas
+matplotlib
